@@ -1,3 +1,4 @@
+<img width="1870" height="907" alt="Screenshot 2026-12-04 154633" src="https://github.com/user-attachments/assets/22511f34-2e15-4aae-9626-01276f86a4b7" />
 # AI Quiz Generator using Python, Ollama and Supabase
 
 ## Project Description
@@ -136,6 +137,7 @@ The Supabase `quizzes` table stores:
 - Creation date
 
 Supabase Row Level Security ensures users can access only their own quiz records.
+<img width="1870" height="907" alt="Screenshot 2026-12-04 154633" src="https://github.com/user-attachments/assets/5a135662-ea43-465b-bf4a-0a775bdb0664" />
 
 ## Conclusion
 
